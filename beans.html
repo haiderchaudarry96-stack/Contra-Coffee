@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Coffee house student website: handmade coffee, flavors and beans.">
+    <title>Coffee Beans | CONTRA Coffee</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Small announcement bar -->
+    <div class="top-bar"><span>GOOD COFFEE. GOOD DAYS. ALWAYS.</span><span class="top-bar-right">FRESHLY BREWED &amp; MADE WITH LOVE &#10022;</span></div>
+    <!-- Main navigation: all links are normal HTML page links -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="Contra Coffee Home">CONTRA<span class="brand-dot">.</span><small>COFFEE HOUSE</small></a>
+            <nav class="main-nav" aria-label="Main menu"><a class="" href="index.html">HOME</a><a class="" href="menu.html">MENU</a><a class="" href="customize.html">BUILD YOUR CUP</a><a class="active" href="beans.html">COFFEE BEANS</a></nav>
+            <a class="header-order" href="customize.html">ORDER NOW <span>&#8599;</span></a>
+        </div>
+    </header>
+    <main>
+
+    <section class="beans-hero"><div class="container beans-hero-layout"><div><span class="eyebrow">FROM GOOD BEANS COME GREAT DAYS</span><h1>Good things<br><em>start here.</em></h1><p>Find your kind of coffee, from smooth morning sips to bold afternoon pick-me-ups. Take the goodness home.</p><a href="#bean-builder" class="btn btn-dark">SHOP COFFEE BEANS &#8599;</a></div><div class="beans-hero-photo"><img class="hero-image" src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=1300&q=85" alt="Close-up photograph of dark roasted coffee beans" loading="lazy" onerror="this.onerror=null;this.src='assets/beans-fallback.svg'"><span class="bean-photo-caption">FRESHLY ROASTED. FULL OF CHARACTER.</span></div></div></section>
+    <section class="section container"><div class="section-top"><div><span class="eyebrow">01 / FIND YOUR MATCH</span><h2>Three ways to <em>love coffee.</em></h2></div></div><div class="bean-info-grid">
+        <article class="bean-info"><span class="bean-number">01</span><h3>Arabica</h3><p>Sweet, smooth and aromatic with hints of fruit and flowers. Great for a mellow everyday cup.</p><span class="bean-tag">SMOOTH &amp; DELICATE</span></article>
+        <article class="bean-info"><span class="bean-number">02</span><h3>Robusta</h3><p>A stronger, bolder flavor with an earthy kick and plenty of body. Great for a serious espresso.</p><span class="bean-tag">STRONG &amp; BOLD</span></article>
+        <article class="bean-info"><span class="bean-number">03</span><h3>House Blend</h3><p>A balanced mix with cozy notes of chocolate and nuts. The all-rounder for any brew.</p><span class="bean-tag">BALANCED &amp; RICH</span></article>
+    </div></section>
+    <section class="roast-strip"><div class="container"><span class="eyebrow light">02 / KNOW YOUR ROAST</span><h2>Light, medium, <em>or dark?</em></h2><div class="roast-grid"><div><span class="roast-dot light-roast"></span><h3>Light Roast</h3><p>Bright, delicate and slightly fruity.</p></div><div><span class="roast-dot medium-roast"></span><h3>Medium Roast</h3><p>Balanced, smooth and pleasantly rich.</p></div><div><span class="roast-dot dark-roast"></span><h3>Dark Roast</h3><p>Strong, bold and full-bodied.</p></div></div></div></section>
+    <section class="section container" id="bean-builder"><div class="section-top"><div><span class="eyebrow">03 / THE HOME BREW KIT</span><h2>Bring the <em>goodness home.</em></h2></div><p class="section-description">Choose your beans, weight and grind.</p></div><div class="beans-builder">
+       <div class="beans-form-photo"><img class="beans-main-img" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1100&q=82" alt="Roasted specialty coffee beans photographed close up" loading="lazy" onerror="this.onerror=null;this.src='assets/beans-fallback.svg'"><p>BREW GOOD. FEEL GOOD.</p></div>
+       <div class="beans-form-box"><form id="beanForm"><div class="two-fields"><div><label class="field-label" for="beanKind">BEAN TYPE</label><select id="beanKind" class="input-control"><option>Arabica</option><option>Robusta</option><option>House Blend</option></select></div><div><label class="field-label" for="roast">ROAST LEVEL</label><select id="roast" class="input-control"><option>Light</option><option selected>Medium</option><option>Dark</option></select></div></div>
+        <label class="field-label" for="origin">COFFEE ORIGIN</label><select id="origin" class="input-control"><option>Colombian</option><option>Ethiopian</option><option>Brazilian</option></select>
+        <span class="field-label">PICK YOUR PACK</span><div class="choice-row three-options"><label class="choice"><input type="radio" name="pack" value="850" checked><span>250g<small>RS. 850</small></span></label><label class="choice"><input type="radio" name="pack" value="1550"><span>500g<small>RS. 1,550</small></span></label><label class="choice"><input type="radio" name="pack" value="2900"><span>1kg<small>RS. 2,900</small></span></label></div>
+        <span class="field-label">HOW WOULD YOU LIKE IT?</span><div class="choice-row two-options"><label class="choice"><input type="radio" name="grind" value="Whole Beans" checked><span>Whole Beans</span></label><label class="choice"><input type="radio" name="grind" value="Ground"><span>Ground</span></label></div>
+        <div class="beans-total"><span>YOUR BEAN PACK</span><strong id="beanTotal">Rs. 850</strong></div><p id="beanSummary" class="bean-summary">Arabica · Medium Roast · Colombian · 250g · Whole Beans</p>
+        <button type="button" class="btn btn-dark full-width" id="addBeans">ADD BEANS TO ORDER &#8599;</button><div id="beanMessage" class="order-message" role="status" aria-live="polite"></div><p class="summary-caption">Sample prices for a student demonstration.</p>
+       </form></div>
+    </div></section>
+    <section class="beans-bottom-banner"><div class="container"><span class="eyebrow light">THE FINAL STEP</span><h2>Make time for <em>your next cup.</em></h2><a href="customize.html" class="btn btn-cream">BUILD A FRESH COFFEE &#8599;</a></div></section>
+
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">CONTRA<span>.</span></a>
+                <p>Fine brews, thoughtful blends, and the little moments that make a day better.</p>
+                <p class="mini-text">ICT WEB DESIGN PROJECT &mdash; DEMONSTRATION ONLY</p>
+            </div>
+            <div>
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a><a href="menu.html">Coffee Menu</a><a href="customize.html">Build Your Cup</a><a href="beans.html">Coffee Beans</a>
+            </div>
+            <div>
+                <h4>THE COFFEE HOUSE</h4>
+                <p>Inspired by coffee culture in Lahore, Pakistan.</p>
+                
+            </div>
+            <div>
+                <h4>YOUR NEXT CUP</h4>
+                <p>Make it hot. Make it iced. Make it yours.</p>
+                <a href="customize.html" class="footer-cta">BUILD A COFFEE &#8599;</a>
+            </div>
+        </div>
+        <div class="container footer-bottom"><span>&copy; 2026 CONTRA Coffee &middot; Haider Sultan </span><span>DESIGNED WITH HTML, CSS &amp; A LITTLE JAVASCRIPT</span></div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

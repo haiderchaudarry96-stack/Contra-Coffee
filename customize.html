@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Coffee house student website: handmade coffee, flavors and beans.">
+    <title>Build Your Coffee | CONTRA Coffee</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Small announcement bar -->
+    <div class="top-bar"><span>GOOD COFFEE. GOOD DAYS. ALWAYS.</span><span class="top-bar-right">FRESHLY BREWED &amp; MADE WITH LOVE &#10022;</span></div>
+    <!-- Main navigation: all links are normal HTML page links -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="Contra Coffee Home">CONTRA<span class="brand-dot">.</span><small>COFFEE HOUSE</small></a>
+            <nav class="main-nav" aria-label="Main menu"><a class="" href="index.html">HOME</a><a class="" href="menu.html">MENU</a><a class="active" href="customize.html">BUILD YOUR CUP</a><a class="" href="beans.html">COFFEE BEANS</a></nav>
+            <a class="header-order" href="customize.html">ORDER NOW <span>&#8599;</span></a>
+        </div>
+    </header>
+    <main>
+
+    <section class="small-page-heading"><div class="container"><span class="eyebrow">CREATED BY YOU. CRAFTED WITH CARE.</span><h1>Your coffee. <em>Your call.</em></h1><p>Choose everything you love, and watch the price update instantly.</p></div></section>
+    <section class="container builder-layout">
+       <div class="builder-form-wrap">
+         <form id="coffeeForm">
+           <div class="form-section"><div class="form-section-title"><span class="step-count">01</span><div><h2>Start with the good stuff</h2><p>Choose your drink and your cup size.</p></div></div>
+              <label class="field-label" for="drink">YOUR DRINK</label>
+              <select id="drink" name="drink" class="input-control">
+                <option value="0" data-id="cappuccino">Classic Cappuccino</option><option value="50" data-id="latte">Signature Latte</option><option value="-50" data-id="americano">Americano</option><option value="100" data-id="mocha">Chocolate Mocha</option><option value="100" data-id="coldbrew">Cold Brew</option><option value="70" data-id="macchiato">Caramel Macchiato</option><option value="120" data-id="frappe">Hazelnut Frappe</option>
+              </select>
+              <span class="field-label">CUP SIZE</span><div class="choice-row three-options">
+                 <label class="choice"><input type="radio" name="size" value="300"><span>Small<small>RS. 300</small></span></label>
+                 <label class="choice"><input type="radio" name="size" value="400" checked><span>Medium<small>RS. 400</small></span></label>
+                 <label class="choice"><input type="radio" name="size" value="500"><span>Large<small>RS. 500</small></span></label>
+              </div>
+           </div>
+           <div class="form-section"><div class="form-section-title"><span class="step-count">02</span><div><h2>Make it yours</h2><p>Personalize your perfect sip.</p></div></div>
+               <div class="two-fields"><div><label class="field-label" for="milk">MILK TYPE</label><select id="milk" class="input-control"><option value="0">Full Cream</option><option value="0">Skim Milk</option><option value="80">Oat Milk (+Rs. 80)</option><option value="90">Almond Milk (+Rs. 90)</option><option value="70">Soy Milk (+Rs. 70)</option></select></div>
+               <div><label class="field-label" for="flavor">READY-MADE FLAVOR</label><select id="flavor" class="input-control"><option value="0">No added flavor</option><option value="50">Vanilla (+Rs. 50)</option><option value="60">Caramel (+Rs. 60)</option><option value="60">Hazelnut (+Rs. 60)</option><option value="70">Mocha (+Rs. 70)</option><option value="40">Cinnamon (+Rs. 40)</option><option value="80">Pumpkin Spice (+Rs. 80) - Seasonal</option></select></div></div>
+               <span class="field-label">SWEETNESS LEVEL</span><div class="choice-row four-options"><label class="choice small-choice"><input type="radio" name="sweetness" value="No sugar"><span>No sugar</span></label><label class="choice small-choice"><input type="radio" name="sweetness" value="Less"><span>Less</span></label><label class="choice small-choice"><input type="radio" name="sweetness" value="Normal" checked><span>Normal</span></label><label class="choice small-choice"><input type="radio" name="sweetness" value="Extra"><span>Extra</span></label></div>
+               <span class="field-label">TEMPERATURE</span><div class="choice-row two-options"><label class="choice"><input type="radio" name="temperature" value="Hot" checked><span>&#9728; Hot</span></label><label class="choice"><input type="radio" name="temperature" value="Iced"><span>&#10052; Iced</span></label></div>
+               <div id="iceBlock" class="ice-block"><span class="field-label">ICE LEVEL</span><div class="choice-row three-options"><label class="choice small-choice"><input type="radio" name="ice" value="Less"><span>Less ice</span></label><label class="choice small-choice"><input type="radio" name="ice" value="Normal" checked><span>Normal ice</span></label><label class="choice small-choice"><input type="radio" name="ice" value="Extra"><span>Extra ice</span></label></div></div>
+           </div>
+           <div class="form-section"><div class="form-section-title"><span class="step-count">03</span><div><h2>The finishing touches</h2><p>A little extra makes it special.</p></div></div>
+              <label class="check-line"><input type="checkbox" id="shot" value="100"><span>Extra espresso shot <small>For that extra kick</small></span><strong>+ RS. 100</strong></label>
+              <span class="field-label">TOPPINGS</span>
+              <label class="check-line"><input type="checkbox" class="topping" value="60" data-label="Whipped Cream"><span>Whipped cream</span><strong>+ RS. 60</strong></label>
+              <label class="check-line"><input type="checkbox" class="topping" value="50" data-label="Caramel Drizzle"><span>Caramel drizzle</span><strong>+ RS. 50</strong></label>
+              <label class="check-line"><input type="checkbox" class="topping" value="50" data-label="Chocolate Syrup"><span>Chocolate syrup</span><strong>+ RS. 50</strong></label>
+              <label class="field-label extra-gap" for="combo">MAKE IT A COMBO</label><select id="combo" class="input-control"><option value="0">Just my coffee</option><option value="250">Add a slice of cake (+Rs. 250)</option><option value="350">Add a fresh sandwich (+Rs. 350)</option></select>
+              <label class="field-label extra-gap" for="instructions">SPECIAL INSTRUCTIONS</label><textarea id="instructions" rows="4" class="input-control" placeholder="e.g. Extra hot, less foam, no cinnamon..."></textarea>
+           </div>
+           <p class="form-hint">Prices are sample prices for this ICT project. This is not a real checkout.</p>
+         </form>
+       </div>
+       <aside class="order-panel"><div class="summary-top"><img class="summary-photo" src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=950&q=82" alt="Fresh cappuccino in a coffee cup" loading="lazy" onerror="this.onerror=null;this.src='assets/coffee-fallback.svg'"><div class="summary-title"><span class="eyebrow">BREWED YOUR WAY</span><h2>Your order <em>summary.</em></h2></div></div>
+         <div class="summary-details">
+           <div class="summary-row"><span>Coffee</span><strong id="sumDrink">Classic Cappuccino</strong></div>
+           <div class="summary-row"><span>Size</span><strong id="sumSize">Medium</strong></div>
+           <div class="summary-row"><span>Milk</span><strong id="sumMilk">Full Cream</strong></div>
+           <div class="summary-row"><span>Sweetness</span><strong id="sumSweet">Normal</strong></div>
+           <div class="summary-row"><span>Temperature / Ice</span><strong id="sumTemp">Hot</strong></div>
+           <div class="summary-row"><span>Flavor</span><strong id="sumFlavor">None</strong></div>
+           <div class="summary-row"><span>Extra shot</span><strong id="sumShot">No</strong></div>
+           <div class="summary-row"><span>Toppings</span><strong id="sumToppings">None</strong></div>
+           <div class="summary-row"><span>Combo</span><strong id="sumCombo">Coffee only</strong></div>
+           <div class="summary-row"><span>Instructions</span><strong id="sumNotes">None</strong></div>
+           <div class="summary-row"><span>Extras added</span><strong id="sumExtras">Rs. 0</strong></div>
+         </div>
+         <div class="summary-total"><span>YOUR TOTAL</span><strong id="coffeeTotal">Rs. 400</strong></div>
+         <button type="button" class="btn btn-dark full-width" id="addCoffee">ADD TO ORDER &#8599;</button>
+         <div id="orderMessage" class="order-message" role="status" aria-live="polite"></div>
+         <p class="summary-caption">Demo only &middot; No real payment will be made.</p>
+       </aside>
+    </section>
+
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">CONTRA<span>.</span></a>
+                <p>Fine brews, thoughtful blends, and the little moments that make a day better.</p>
+                <p class="mini-text">ICT WEB DESIGN PROJECT &mdash; DEMONSTRATION ONLY</p>
+            </div>
+            <div>
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a><a href="menu.html">Coffee Menu</a><a href="customize.html">Build Your Cup</a><a href="beans.html">Coffee Beans</a>
+            </div>
+            <div>
+                <h4>THE COFFEE HOUSE</h4>
+                <p>Inspired by coffee culture in Lahore, Pakistan.</p>
+               
+            </div>
+            <div>
+                <h4>YOUR NEXT CUP</h4>
+                <p>Make it hot. Make it iced. Make it yours.</p>
+                <a href="customize.html" class="footer-cta">BUILD A COFFEE &#8599;</a>
+            </div>
+        </div>
+        <div class="container footer-bottom"><span>&copy; 2026 CONTRA Coffee &middot; Haider Sultan </span><span>DESIGNED WITH HTML, CSS &amp; A LITTLE JAVASCRIPT</span></div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
